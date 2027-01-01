@@ -17,6 +17,10 @@ Let's keep it simple
 4. Separate Websocket servers for handling real time games
 5. Redis for storing all moves of a game in a queue
 
+## Running it in the cloud, or on any Linux machine
+
+`scripts/cloud-dev.sh` installs everything, starts a local Postgres and runs all three parts at http://localhost:5173. Guest login works right away. Google and GitHub login need your own keys in `apps/backend/.env`.
+
 ## Setting it up locally
 
  - Clone the repo
