@@ -19,7 +19,7 @@ Let's keep it simple
 
 ## Running it in the cloud, or on any Linux machine
 
-`scripts/cloud-dev.sh` installs everything, starts a local Postgres and runs all three parts at http://localhost:5173. Guest login works right away. Google and GitHub login need your own keys in `apps/backend/.env`.
+On Debian or Ubuntu with Node 18 or newer and root or sudo, `scripts/cloud-dev.sh` installs the packages, starts a local Postgres and runs all three parts at http://localhost:5173. Guest login works right away. Google and GitHub login need your own keys in `apps/backend/.env`.
 
 ## Setting it up locally
 

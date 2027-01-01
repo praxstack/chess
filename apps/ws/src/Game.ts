@@ -6,6 +6,7 @@ import {
 } from './messages';
 import { db } from './db';
 import { randomUUID } from 'crypto';
+import { AuthProvider } from '@prisma/client';
 import { socketManager, User } from './SocketManager';
 
 type GAME_STATUS = 'IN_PROGRESS' | 'COMPLETED' | 'ABANDONED' | 'TIME_UP' | 'PLAYER_EXIT';
